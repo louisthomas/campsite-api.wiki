@@ -17,3 +17,6 @@ https://www.interdb.jp/pg/pgsql05.html
 Snapshot isolation & repeatable read
 
 https://mbukowicz.github.io/databases/2020/05/01/snapshot-isolation-in-postgresql.html
+
+Date range overlap constraint:
+https://dba.stackexchange.com/questions/110582/uniqueness-constraint-with-date-range
