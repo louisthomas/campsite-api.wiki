@@ -20,3 +20,5 @@ https://mbukowicz.github.io/databases/2020/05/01/snapshot-isolation-in-postgresq
 
 Date range overlap constraint:
 https://dba.stackexchange.com/questions/110582/uniqueness-constraint-with-date-range
+
+https://www.markusbodner.com/til/2019/01/02/no-overlapping-dateranges-in-postgres/
