@@ -8,3 +8,6 @@ http://ithare.com/databases-101-acid-mvcc-vs-locks-transaction-isolation-levels-
 
 Database scaling:
 http://ithare.com/gradual-oltp-db-development-from-zero-to-10-billion-transactions-per-year-and-beyond/
+
+Serialize
+https://speakerdeck.com/ept/transactions-myths-surprises-and-opportunities?slide=62
